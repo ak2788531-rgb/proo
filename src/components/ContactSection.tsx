@@ -16,43 +16,43 @@ const techLogos = [
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="py-24 relative z-10 overflow-hidden">
+    <section id="contact" className="py-24 bg-[var(--color-brut-bg)] relative z-10 overflow-hidden">
       <div className="container mx-auto px-6 max-w-4xl text-center">
         <FadeIn>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Let's Work Together</h2>
-          <p className="text-gray-400 text-lg mb-16">
+          <h2 className="font-heading text-4xl md:text-6xl font-black text-[var(--color-brut-dark)] uppercase mb-6">Let's Work Together</h2>
+          <p className="text-[var(--color-brut-dark)] font-medium text-lg mb-16">
             Looking to elevate your brand with advanced AI content strategies or run high-converting ad campaigns? Get in touch!
           </p>
         </FadeIn>
 
         <div className="grid md:grid-cols-3 gap-6">
           <FadeIn delay={0.1}>
-            <a href="mailto:itzahmedk@gmail.com" className="flex flex-col items-center p-8 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
-              <div className="w-12 h-12 rounded-full bg-cyan-400/10 flex items-center justify-center mb-4">
-                <Mail className="w-6 h-6 text-cyan-400" />
+            <a href="mailto:ahmed@toqx.in" className="brutalist-card flex flex-col items-center p-8 bg-white hover:bg-[var(--color-brut-orange)]">
+              <div className="w-14 h-14 bg-[var(--color-brut-yellow)] border-2 border-[var(--color-brut-dark)] shadow-[3px_3px_0px_#1A1A1A] flex items-center justify-center mb-4">
+                <Mail className="w-6 h-6 text-[var(--color-brut-dark)]" />
               </div>
-              <h3 className="text-white font-medium mb-1">Email</h3>
-              <p className="text-gray-400 text-sm">itzahmedk@gmail.com</p>
+              <h3 className="text-[var(--color-brut-dark)] font-black uppercase text-xl mb-1">Email</h3>
+              <p className="text-[var(--color-brut-dark)] font-bold text-sm">ahmed@toqx.in</p>
             </a>
           </FadeIn>
 
           <FadeIn delay={0.2}>
-            <a href="https://wa.me/919972004203" target="_blank" rel="noreferrer" className="flex flex-col items-center p-8 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
-              <div className="w-12 h-12 rounded-full bg-green-400/10 flex items-center justify-center mb-4">
-                <SiWhatsapp className="w-6 h-6 text-green-400" />
+            <a href="https://wa.me/919972004203" target="_blank" rel="noreferrer" className="brutalist-card flex flex-col items-center p-8 bg-white hover:bg-[var(--color-brut-green)]">
+              <div className="w-14 h-14 bg-[var(--color-brut-yellow)] border-2 border-[var(--color-brut-dark)] shadow-[3px_3px_0px_#1A1A1A] flex items-center justify-center mb-4 text-[var(--color-brut-dark)]">
+                <SiWhatsapp size={24} />
               </div>
-              <h3 className="text-white font-medium mb-1">WhatsApp</h3>
-              <p className="text-gray-400 text-sm">+91 9972004203</p>
+              <h3 className="text-[var(--color-brut-dark)] font-black uppercase text-xl mb-1">WhatsApp</h3>
+              <p className="text-[var(--color-brut-dark)] font-bold text-sm">+91 9972004203</p>
             </a>
           </FadeIn>
 
           <FadeIn delay={0.3}>
-            <a href="https://www.instagram.com/mr.ahmxd?igsh=MXdmNHE2ZmRzamNrYQ==" target="_blank" rel="noreferrer" className="flex flex-col items-center p-8 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
-              <div className="w-12 h-12 rounded-full bg-pink-400/10 flex items-center justify-center mb-4">
-                <SiInstagram className="w-6 h-6 text-pink-400" />
+            <a href="https://www.instagram.com/mr.ahmxd?igsh=MXdmNHE2ZmRzamNrYQ==" target="_blank" rel="noreferrer" className="brutalist-card flex flex-col items-center p-8 bg-white hover:bg-[#FF90E8]">
+              <div className="w-14 h-14 bg-[var(--color-brut-yellow)] border-2 border-[var(--color-brut-dark)] shadow-[3px_3px_0px_#1A1A1A] flex items-center justify-center mb-4 text-[var(--color-brut-dark)]">
+                <SiInstagram size={24} />
               </div>
-              <h3 className="text-white font-medium mb-1">Instagram</h3>
-              <p className="text-gray-400 text-sm">@mr.ahmxd</p>
+              <h3 className="text-[var(--color-brut-dark)] font-black uppercase text-xl mb-1">Instagram</h3>
+              <p className="text-[var(--color-brut-dark)] font-bold text-sm">@mr.ahmxd</p>
             </a>
           </FadeIn>
         </div>
@@ -68,16 +68,16 @@ export default function ContactSection() {
               hoverSpeed={0}
               scaleOnHover
               fadeOut
-              fadeOutColor="#030712"
+              fadeOutColor="#F4F4F0"
               ariaLabel="Technology stack"
-              className="text-gray-400"
+              className="text-[var(--color-brut-dark)]"
             />
           </div>
         </FadeIn>
 
         <FadeIn delay={0.5}>
-          <div className="pt-8 border-t border-white/10 text-gray-500 text-sm">
-            © {new Date().getFullYear()} Ahmed Khan. Built with React & Tailwind CSS.
+          <div className="pt-8 border-t-4 border-[var(--color-brut-dark)] text-[var(--color-brut-dark)] font-bold text-sm uppercase mt-12">
+            © {new Date().getFullYear()} Ahmed Khan. Built with Brutalist Design.
           </div>
         </FadeIn>
       </div>

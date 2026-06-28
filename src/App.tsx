@@ -7,7 +7,7 @@ import ContactSection from "./components/ContactSection";
 
 export default function App() {
   return (
-    <div className="bg-[#030712] text-gray-100 min-h-screen font-sans selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div className="bg-[#F4F4F0] text-[#1A1A1A] min-h-screen font-sans selection:bg-[#F2613F] selection:text-white">
       <Header />
       <HeroSection />
       <AboutSection />

@@ -24,17 +24,17 @@ export default function Header() {
       initial="visible"
       animate={hidden ? "hidden" : "visible"}
       transition={{ duration: 0.4, ease: [0.21, 0.47, 0.32, 0.98] }}
-      className="fixed top-0 left-0 right-0 z-50 bg-[#030712]/80 backdrop-blur-lg border-b border-white/10"
+      className="fixed top-0 left-0 right-0 z-50 bg-[var(--color-brut-bg)] border-b-4 border-[var(--color-brut-dark)]"
     >
       <nav className="container mx-auto px-6 h-20 flex items-center justify-between">
-        <a href="#" className="text-xl font-bold text-white tracking-tighter">
-          AHMED<span className="text-cyan-400">.</span>
+        <a href="#" className="font-heading text-3xl font-black text-[var(--color-brut-dark)] tracking-tighter">
+          AHMED<span className="text-[var(--color-brut-orange)]">.</span>
         </a>
-        <div className="hidden md:flex gap-8 text-sm font-medium text-gray-300">
-          <a href="#about" className="hover:text-cyan-400 transition-colors">About</a>
-          <a href="#services" className="hover:text-cyan-400 transition-colors">Services</a>
-          <a href="#experience" className="hover:text-cyan-400 transition-colors">Experience</a>
-          <a href="#contact" className="hover:text-cyan-400 transition-colors">Contact</a>
+        <div className="hidden md:flex gap-4 text-sm font-bold text-[var(--color-brut-dark)] uppercase">
+          <a href="#about" className="hover:bg-[var(--color-brut-yellow)] px-3 py-1 border-2 border-transparent hover:border-[var(--color-brut-dark)] transition-colors">About</a>
+          <a href="#services" className="hover:bg-[var(--color-brut-yellow)] px-3 py-1 border-2 border-transparent hover:border-[var(--color-brut-dark)] transition-colors">Services</a>
+          <a href="#experience" className="hover:bg-[var(--color-brut-yellow)] px-3 py-1 border-2 border-transparent hover:border-[var(--color-brut-dark)] transition-colors">Experience</a>
+          <a href="#contact" className="hover:bg-[var(--color-brut-yellow)] px-3 py-1 border-2 border-transparent hover:border-[var(--color-brut-dark)] transition-colors">Contact</a>
         </div>
       </nav>
     </motion.header>

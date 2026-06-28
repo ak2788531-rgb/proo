@@ -6,6 +6,7 @@ interface FadeInProps {
   delay?: number;
   className?: string;
   direction?: "up" | "down" | "left" | "right" | "scale" | "none";
+  key?: string | number;
 }
 
 export function FadeIn({ children, delay = 0, className = "", direction = "up" }: FadeInProps) {
